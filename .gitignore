@@ -1,0 +1,32 @@
+# Runtime-generated data
+brief2launch/campaign_store.json
+
+# Secrets & local config
+.env
+.env.*
+brief2launch/.env
+!.env.example
+!brief2launch/.env.example
+
+# Claude / AI tool config
+.claude
+
+# Python
+__pycache__/
+*/__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+brief2launch/.venv/
+*.egg-info/
+dist/
+build/
+
+# uv
+.uv/
+
+# macOS
+.DS_Store
+
